@@ -48,7 +48,7 @@ Requires Python 3.10 or newer.
 ### Look up a single CVE
 
 ```bash
-python cve.py CVE-2021-44228
+python cve.py CVE-2026-43341
 ```
 
 ![Single CVE detail panel](images/image2.png)
